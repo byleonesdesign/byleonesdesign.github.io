@@ -118,3 +118,33 @@ dialog.zoom button{position:absolute;top:10px;right:10px;width:44px;height:44px;
 .app-bar .ic{display:flex;gap:14px}
 .app-bar svg{width:21px;height:21px;fill:none;stroke:#efe2cf;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;display:block}
 .avatar img{width:72%;height:72%;object-fit:contain;display:block}
+
+/* Instagram profile + YouTube channel mockups */
+.screen.ig{display:flex;flex-direction:column}
+.ig-top{padding:46px 16px 8px;font-size:14px;font-weight:600}
+.ig-head{display:flex;align-items:center;gap:14px;padding:6px 16px 10px}
+.ig-head b{display:block;font-size:13px;font-weight:600}.ig-head span{display:block;font-size:11px;color:#a08c7c;margin-top:2px}
+.ig-av{width:62px;height:62px;border-radius:50%;background:#150818;display:flex;align-items:center;justify-content:center;flex:none;box-shadow:0 0 0 2px #0e0b0a,0 0 0 3.5px #8a3a6a}
+.ig-av img{width:70%;height:70%;object-fit:contain}
+.ig-btns{display:grid;grid-template-columns:1fr 1fr;gap:6px;padding:4px 16px 12px}
+.ig-btns span{background:#2a201c;border-radius:8px;text-align:center;font-size:11.5px;font-weight:600;padding:7px 0}
+.ig-btns span.on{background:#3d6fd8;color:#fff}
+.ig-tabs{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid #2a1f1b}
+.ig-tabs svg{width:20px;height:20px;margin:8px auto;display:block;color:#7a6a5e}
+.ig-tabs svg:first-child{color:#efe2cf}
+.ig-tabs{box-shadow:inset 0 -1px 0 #2a1f1b}
+.ig-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5px;flex:1 1 auto!important;min-height:0;overflow:hidden;align-content:start}
+.ig-grid img{width:100%;aspect-ratio:3/4;object-fit:cover;display:block;cursor:zoom-in}
+.lscreen.yt{display:flex;flex-direction:column;gap:10px;padding:16px 18px}
+.yt-head{display:flex;align-items:center;gap:12px}
+.yt-head .ig-av{width:40px;height:40px;box-shadow:none}
+.yt-head b{font-size:15px;font-weight:600}
+.yt-tabs{display:flex;gap:18px;font-size:11.5px;color:#a08c7c;border-bottom:1px solid #2a1f1b}
+.yt-tabs span{padding-bottom:7px}.yt-tabs .on{color:#efe2cf;box-shadow:inset 0 -2px 0 #efe2cf}
+.yt-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px 12px;flex:1;min-height:0;overflow:hidden;align-content:start}
+.yt-grid a{display:block;color:#efe2cf;text-decoration:none}
+.yt-grid img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:7px;display:block;cursor:zoom-in}
+.yt-grid b{display:block;font-size:11px;font-weight:500;margin-top:6px;line-height:1.25}
+.yt-grid span{display:block;font-size:10px;color:#a08c7c;margin-top:2px}
+@media(max-width:600px){.lscreen.yt{padding:10px;gap:7px}.yt-grid{gap:8px}.yt-grid b{font-size:9px}.yt-grid span{display:none}.yt-head .ig-av{width:28px;height:28px}.yt-head b{font-size:12px}}
+.ig-grid img{border-radius:0!important}
