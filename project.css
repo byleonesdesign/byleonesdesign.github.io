@@ -4,9 +4,9 @@
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
 a{color:var(--blush)}a:focus-visible,button:focus-visible{outline:2px solid var(--blush);outline-offset:3px}
-h1,h2,h3{font-family:'Bodoni Moda',Didot,Georgia,serif;font-weight:400;line-height:1.05;text-wrap:balance;margin:0}
+h1,h2,h3{font-family:'DM Serif Display',Didot,Georgia,serif;font-weight:400;line-height:1.05;text-wrap:balance;margin:0}
 h2{font-size:clamp(30px,4vw,46px)}h3{font-size:clamp(22px,2.2vw,28px)}
-h1,h2,h3,.work h3,.offer h3,.stat b,.reel b,figcaption b{font-weight:600;font-variation-settings:'opsz' 12}
+h1,h2,h3,.work h3,.offer h3,.stat b,.reel b,figcaption b{font-weight:400;font-variation-settings:normal}
 
 .wrap{max-width:1240px;margin:0 auto;padding:0 max(5vw,16px)}
 .band{padding:clamp(48px,7vw,96px) 0}
@@ -18,7 +18,7 @@ button.pill{background:transparent;font:inherit;cursor:pointer}button.pill[aria-
 
 .nav{border-bottom:1px solid var(--line)}
 .nav .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;justify-content:space-between;min-height:64px}
-.logo{font-family:'Bodoni Moda',serif;font-style:italic;font-size:26px;color:var(--ink);text-decoration:none}
+.logo{font-family:'DM Serif Display',serif;font-style:italic;font-size:26px;color:var(--ink);text-decoration:none}
 .nav a.back{color:var(--ink);text-decoration:none;padding:10px 0}.nav a.back:hover{color:var(--blush)}
 
 .phead{padding:clamp(40px,6vw,80px) 0 0}
@@ -99,7 +99,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 40px;color:#a08c7c;font-s
 .conn-card:hover{border-color:var(--blush);background:var(--card)}
 .conn-card img{width:72px;height:72px;object-fit:cover;border-radius:12px;flex:none}
 .conn-card span{display:block;font-size:13px;color:var(--mute)}
-.conn-card b{font-family:'Bodoni Moda',serif;font-weight:500;font-size:21px;line-height:1.15}
+.conn-card b{font-family:'DM Serif Display',serif;font-weight:500;font-size:21px;line-height:1.15}
 
 /* Bolder, more readable serif headings everywhere */
-h1,h2,h3,.cols h3,.work h3,.offer h3,.stat b,.reel b,figcaption b,.paper figcaption b,.spot li b,.conn-card b,.btxt h3,.pillar h3,.next h2{font-weight:600!important;font-variation-settings:'opsz' 12!important}
+h1,h2,h3,.cols h3,.work h3,.offer h3,.stat b,.reel b,figcaption b,.paper figcaption b,.spot li b,.conn-card b,.btxt h3,.pillar h3,.next h2{font-weight:400!important;font-variation-settings:normal!important}
